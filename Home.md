@@ -1,0 +1,2 @@
+
+3/11/25 - Final revisions being made to the shroud, cooling, and wiring routing. Photos being taken to be used in the build guide which will be coming soon. Available with knomi delete, and also working on knomi1 and knomi2 adapters. I hope to have everything complete in the coming week. Major changes to most all of the components for quality of life. 
